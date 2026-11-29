@@ -1,44 +1,47 @@
-# DSH Bug Watch — 2026-11-28
+# DSH Bug Watch — 2026-11-29
 
 **目标仓库**: [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness/discussions)
-**本次扫描 Bug 类讨论数**: 25
+**本次扫描 Bug 类讨论数**: 29
 
 ## 🏛️ 官方参与 — committer 互动（采纳答案 / 评论 / 合并 PR）
 _（无）_
 
 ## 👥 社区参与 — 已采纳答案，作者非 committer
-_（无）_
+- [#14170](https://github.com/deepseek-ai/deepseek-harness/discussions/14170) **[Bug] 任务执行中拖拽会话跨工作区，导致孤儿会话并引发 sessionController 全局崩溃**<br/>  分类：Q&A · 标签：— · 最近更新：2026-11-28
 
 ## 📝 仅报告 — 无人互动
-- [#14343](https://github.com/deepseek-ai/deepseek-harness/discussions/14343) [BUG] Web UI freezes completely when opening a long history conversation (renderer pegged at 100% CPU)
-- [#14470](https://github.com/deepseek-ai/deepseek-harness/discussions/14470) [bug] ContextMeter disappears from composer dock while voice input is active
-- [#13055](https://github.com/deepseek-ai/deepseek-harness/discussions/13055) [Bug][0.2.2-rc.1] 会话全文检索在活跃会话里失败：检索窗口内语料有任何变化即 SESSION_QUERY_PERSISTENCE_FAILED（实测 75.5s，吃光 PTC run_code 120s 预算）
-- [#14459](https://github.com/deepseek-ai/deepseek-harness/discussions/14459) [Bug] Startup crash: profile package.json with UTF-8 BOM causes JSON.parse failure (Unexpected token '﻿')
-- [#9905](https://github.com/deepseek-ai/deepseek-harness/discussions/9905) [Bug][macOS] 局域网访问被系统静默阻断（errno 65）：Info.plist 缺少 NSLocalNetworkUsageDescription
-- [#14454](https://github.com/deepseek-ai/deepseek-harness/discussions/14454) [Bug][0.2.2-rc.5][macOS] Desktop Host idles at ~100% CPU due to client-hmr polling 113 ASAR bundles
-- [#14453](https://github.com/deepseek-ai/deepseek-harness/discussions/14453) [Bug][0.2.3-alpha.2] 异常退出 Plan 模式后，恢复原会话无法通过 /plan off 退出计划模式
-- [#11111](https://github.com/deepseek-ai/deepseek-harness/discussions/11111) Bug report: dollar signs in prose are rendered as inline LaTeX
-- [#7899](https://github.com/deepseek-ai/deepseek-harness/discussions/7899) Bug: 工具调用把系统键盘焦点移到自己的窗口，导致输入被投递到别处并污染用户文本 — 模型无法判断用户是否在打字
-- [#14442](https://github.com/deepseek-ai/deepseek-harness/discussions/14442) [Bug] Windows Job runner "managed range empty" failures: surface the runner stderr and status instead of only a generic fail-closed message
+- [#14514](https://github.com/deepseek-ai/deepseek-harness/discussions/14514) [Bug] NO_PROXY loopback injection writes "[::1]", crashing Python httpx 0.28+ (breaks httpx-based MCP servers)
+- [#14512](https://github.com/deepseek-ai/deepseek-harness/discussions/14512) [Bug] 长会话把 host 顶到 V8 堆上限后 SIGABRT（exit 134）
+- [#14381](https://github.com/deepseek-ai/deepseek-harness/discussions/14381) [Bug] Reusing a blank Session keeps a replaced preset definition: the new conversation runs the previous tool surface
+- [#14509](https://github.com/deepseek-ai/deepseek-harness/discussions/14509) [Bug] One manual stop can permanently brick a Session: a thinking-only interrupted assistant turn serializes to an empty-content message and the provider rejects every later request
+- [#14506](https://github.com/deepseek-ai/deepseek-harness/discussions/14506) [Bug] A schedule bound to one Session goes permanently dark after a CONTENT_REFUSED turn, and its target cannot be rebound from another Session
+- [#14504](https://github.com/deepseek-ai/deepseek-harness/discussions/14504) [Bug][IM] 斜杠指令在 IM 聊天中全部失效：dsh-im 的 parseCommand 未处理 normalize() 包裹的 <p> 节点
+- [#13356](https://github.com/deepseek-ai/deepseek-harness/discussions/13356) Bug: terminal-bash sandbox-mode fence listener outlives the plugin
+- [#11058](https://github.com/deepseek-ai/deepseek-harness/discussions/11058) [Bug Report]：超长会话无法分叉，且 fork 失败完全静默（V8 字符串上限 + 客户端吞错）
+- [#14152](https://github.com/deepseek-ai/deepseek-harness/discussions/14152) [Bug] Desktop 主会话上滑离开底部后，持续输出仍带动阅读位置
+- [#10099](https://github.com/deepseek-ai/deepseek-harness/discussions/10099) Bug: Loader inject has no optional/timeout degrade - a third-party bundle can permanently block core agent presets while dsh only logs a warning
+- [#14501](https://github.com/deepseek-ai/deepseek-harness/discussions/14501) [Bug][HMR] Directory-to-link replacement retains realpath cache and fails with ENOENT lstat <profile>/vendor
+- [#14496](https://github.com/deepseek-ai/deepseek-harness/discussions/14496) [Bug][Windows] 「在文件夹显示」打开的资源管理器窗口始终不可见，且每次调用泄漏一个 explorer -Embedding 进程
+- [#14495](https://github.com/deepseek-ai/deepseek-harness/discussions/14495) [Bug][阻断性回归] npm 新版 v0.2.3-alpha.3 仍可复现：切换 worktree 后，同一 PTC 会话的 run_code 全部失败
+- [#14489](https://github.com/deepseek-ai/deepseek-harness/discussions/14489) [Bug] google-vertex：API Key 模式仅配置全球域名时请求落到默认区域
+- [#14488](https://github.com/deepseek-ai/deepseek-harness/discussions/14488) Bug report + patch: Win32 1175/32 lose errno identity (EIO) and ReplaceFileW has no retry
+- [#14486](https://github.com/deepseek-ai/deepseek-harness/discussions/14486) [Bug] Stale `dsh-storage-domain@0.2.2-alpha.2` in a profile's node_modules silently disables the core storage-domain row, leaving Workspace/Session services pending
 - [#14220](https://github.com/deepseek-ai/deepseek-harness/discussions/14220) [Bug] 助手回复会把下一轮用户消息和运行时上下文续写进正文
-- [#14059](https://github.com/deepseek-ai/deepseek-harness/discussions/14059) [BUG] Auto review omits reasoning effort; forced-thinking models (GLM-5.3) reject every review request
-- [#14369](https://github.com/deepseek-ai/deepseek-harness/discussions/14369) [Bug] Session permanently unusable after image + literal `<|image_pad|>` in history; Trajectory view hides the failure report
-- [#14432](https://github.com/deepseek-ai/deepseek-harness/discussions/14432) [Bug] web_fetch: script text media types (application/javascript) are rejected, and binary rejections name no alternative
-- [#14429](https://github.com/deepseek-ai/deepseek-harness/discussions/14429) [Bug] web boot names the wrong plugin: a dead batch script is reported as import failed (see console …) on innocent entries
-- [#14426](https://github.com/deepseek-ai/deepseek-harness/discussions/14426) [Bug] workspace-write on a WSL UNC workspace root fails with a misleading ACL permission error — coded diagnosis proposed
-- [#14422](https://github.com/deepseek-ai/deepseek-harness/discussions/14422) [Bug] Auto review: the reviewer request drops the session reasoningEffort, so thinking-only routes block every reviewed tool
-- [#14421](https://github.com/deepseek-ai/deepseek-harness/discussions/14421) [Bug] cordis_inspect: a JSON-encoded object `input` is rejected after passing tool validation
-- [#12798](https://github.com/deepseek-ai/deepseek-harness/discussions/12798) [Bug]: 压缩过于频繁，没有达到上下文的一半
+- [#13971](https://github.com/deepseek-ai/deepseek-harness/discussions/13971) [Bug] dsh_session_log 默认上限 8 MiB 不感知模型窗口：积压饱和后请求体永久超窗，压缩上下文也无法恢复
+- [#14482](https://github.com/deepseek-ai/deepseek-harness/discussions/14482) [Bug] Missing attachment objects are misreported as "DeepSeek Messages transport failed" and retried 5×
+- [#14480](https://github.com/deepseek-ai/deepseek-harness/discussions/14480) [Bug] 实时 append 拒绝旧版 plugin source：本轮以 UNKNOWN 失败，step/start 与 turn/end 未落盘
+- [#6441](https://github.com/deepseek-ai/deepseek-harness/discussions/6441) [Bug][WSL2] dsh web freeze: sync reverse DNS in flock libc probe (missing excludeNetwork)
+- [#11441](https://github.com/deepseek-ai/deepseek-harness/discussions/11441) [Bug] 20–90 s blackout after the first Web UI load: sync process.report.getReport() in the flock libc probe (0.2.1-rc.2, WSL2 + Clash DNS)
+- [#14343](https://github.com/deepseek-ai/deepseek-harness/discussions/14343) [BUG] Web UI freezes completely when opening a long history conversation (renderer pegged at 100% CPU)
 - [#12532](https://github.com/deepseek-ai/deepseek-harness/discussions/12532) [Bug] LocalSubprocessRuntime.spawn() 未透传 WindowsJobInternals / LinuxScopeInternals，导致 runner 启动 seam 在生产路径不可达
-- [#11608](https://github.com/deepseek-ai/deepseek-harness/discussions/11608) [Bug] Eager projection-cache load dominates `dsh web` startup: 969 records / 209 MB → 5.3 s of validation (26%)
-- [#12438](https://github.com/deepseek-ai/deepseek-harness/discussions/12438) [Bug] macOS 桌面端右侧白色顶栏拖拽热区过窄（空白会话仅 40px）且部分主面板（如自动化任务）完全缺失 data-window-drag
 - [#11893](https://github.com/deepseek-ai/deepseek-harness/discussions/11893) [Bug] LocalSubprocessRuntime.spawn() drops the internals argument when calling launchWindowsJob/launchLinuxScope
-- [#14414](https://github.com/deepseek-ai/deepseek-harness/discussions/14414) [Bug] /compact on a large Session: summarization bypasses the provider retry policy, and the failure text hides the cause
-- [#14387](https://github.com/deepseek-ai/deepseek-harness/discussions/14387) [Bug] DSH API 请求失败后上下文占用显示归零：失败路径的零值 usage 被当作真实采样
+- [#14459](https://github.com/deepseek-ai/deepseek-harness/discussions/14459) [Bug] Startup crash: profile package.json with UTF-8 BOM causes JSON.parse failure (Unexpected token '﻿')
+- [#10482](https://github.com/deepseek-ai/deepseek-harness/discussions/10482) [Bug] 0.2.1-rc.2 Web GUI 输入框打字丢字（中英文均复现，与皮肤/插件无关）
+- [#14471](https://github.com/deepseek-ai/deepseek-harness/discussions/14471) [Bug] 压缩后回复正文开头出现 "You are a helpful assistant."（instructions 兜底值泄漏）
 
 ## 📋 官方名单配置
 _当前 logins_: `chinesezjc, creatixchu, geeeekexplorer, imccyu, j-xiang, kermanx, kingwl, leggasai, lsdsjy, pku-xht, shigma, tianyicui, turtle1999, yifandingd, yifffan, zdaxie`
 _当前 orgs_: `deepseek-ai`
 _编辑 `maintainers.json` 或新建 `maintainers.local.json` 后提交触发新一轮扫描即可生效。_
 
-_Last updated: 2026-11-28T05:55:26.636Z_
+_Last updated: 2026-11-29T05:03:32.067Z_
