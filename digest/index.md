@@ -1,50 +1,48 @@
-# DSH Bug Watch — 2026-12-20
+# DSH Bug Watch — 2026-12-21
 
 **目标仓库**: [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness/discussions)
-**本次扫描 Bug 类讨论数**: 31
+**本次扫描 Bug 类讨论数**: 30
 
 ## 🏛️ 官方参与 — committer 互动（采纳答案 / 评论 / 合并 PR）
 _（无）_
 
 ## 👥 社区参与 — 已采纳答案，作者非 committer
-_（无）_
+- [#16169](https://github.com/deepseek-ai/deepseek-harness/discussions/16169) **[Bug][Windows] 自定义安装目录启动即闪退（0x80000003）：继承孤立 AppContainer SID 且缺失 ALL APPLICATION PACKAGES 权限**<br/>  分类：Q&A · 标签：— · 最近更新：2026-12-21
 
 ## 📝 仅报告 — 无人互动
-- [#16133](https://github.com/deepseek-ai/deepseek-harness/discussions/16133) [Bug] cua-mcp maintenance sessions pollute the Desktop history list and always fail to load (tool/ptc-dispatch-start is outside an open turn)
-- [#16127](https://github.com/deepseek-ai/deepseek-harness/discussions/16127) Bug: assistant text block after tool_use (from another provider) makes DeepSeek /anthropic reject every request with 400
-- [#16124](https://github.com/deepseek-ai/deepseek-harness/discussions/16124) Bug: llm-pi-ai replays assistants with zero usage, so max_tokens is clamped from a char estimate (~2.7x too high) and replies truncate at 32768
-- [#16122](https://github.com/deepseek-ai/deepseek-harness/discussions/16122) [Bug] lake cannot executing lean in Workspace Write mode
-- [#16118](https://github.com/deepseek-ai/deepseek-harness/discussions/16118) Bug: crash during compaction leaves the session log unreadable (turn/end crosses an open compaction)
-- [#16117](https://github.com/deepseek-ai/deepseek-harness/discussions/16117) [Bug] credentials-local modifyRecord accepts a malformed record key, which bricks DSH boot
-- [#16116](https://github.com/deepseek-ai/deepseek-harness/discussions/16116) [Bug] Active schedule loses its timer forever after EPERM writing schedule.json
-- [#16115](https://github.com/deepseek-ai/deepseek-harness/discussions/16115) [Bug] Stale opencode-go catalog in DSH 0.3.0-rc.4: deepseek-v4.1-flash labeled "Flash 1017" and Fast variant missing
-- [#16106](https://github.com/deepseek-ai/deepseek-harness/discussions/16106) [Bug] 0.3.0-rc.4：连续 12 步在 49-token 候选上压缩失败，跨轮次累计等待 234 秒 / Repeated pre-step compaction after shrink rejection
-- [#16100](https://github.com/deepseek-ai/deepseek-harness/discussions/16100) [Bug][Windows][CUA] activate() fails with FOREGROUND_DENIED: Windows.Activate() uses a bare SetForegroundWindow(), blocking system input for apps that ignore posted messages
-- [#16099](https://github.com/deepseek-ai/deepseek-harness/discussions/16099) [Bug] 内置 Computer Use（Windows）窗口截图一律失败：WINDOW_CHANGED
+- [#16187](https://github.com/deepseek-ai/deepseek-harness/discussions/16187) [Bug] llm-pi-ai caps replies at 1 token near the context window, before compaction starts
+- [#15305](https://github.com/deepseek-ai/deepseek-harness/discussions/15305) [Bug] open-in-app cannot launch Electron editors: ELECTRON_RUN_AS_NODE leaks from the desktop Host into spawned apps
+- [#12278](https://github.com/deepseek-ai/deepseek-harness/discussions/12278) [bug]工具调用失导致败任务停滞的问题
+- [#16185](https://github.com/deepseek-ai/deepseek-harness/discussions/16185) [Bug] `web_search`/`web_fetch` missing from the first model request of fresh Agents (subagent spawn / resume) — tools-array flip busts the prefix KV-cache
+- [#16180](https://github.com/deepseek-ai/deepseek-harness/discussions/16180) [Bug] 长会话图片超预算后 image/offload 静默卸载旧图，模型只看到元信息文本（dsh-opencode-go / deepseek-v4.1-flash）
 - [#16098](https://github.com/deepseek-ai/deepseek-harness/discussions/16098) Bug: /compact 后 profile package.json 与 cordis.patch.yml 被 initProfile() 覆盖（附 gist 全量报告）
-- [#6218](https://github.com/deepseek-ai/deepseek-harness/discussions/6218) Bug: reasoning-only completions are reported as successful - the EMPTY_RESPONSE guard tests order.length, which counts the reasoning block
-- [#14422](https://github.com/deepseek-ai/deepseek-harness/discussions/14422) [Bug] Auto review: the reviewer request drops the session reasoningEffort, so thinking-only routes block every reviewed tool
-- [#16095](https://github.com/deepseek-ai/deepseek-harness/discussions/16095) [Bug] Windows 桌面端：右栏空白处滚轮会滚动整个文档——侧栏/对话/右栏整体位移，fixed 标题栏不动（附帧差分证据与一行修复建议）
-- [#15334](https://github.com/deepseek-ai/deepseek-harness/discussions/15334) [Bug] dsh-timeline persists full model requests; 96-97% of large session logs, drives host heap OOM (0.2.3-alpha.4)
-- [#16091](https://github.com/deepseek-ai/deepseek-harness/discussions/16091) [Bug][Windows Desktop] In-app update fails during Authenticode verification — Suggestion to offer "Save installer…" and a non-sandboxed launch location
-- [#15228](https://github.com/deepseek-ai/deepseek-harness/discussions/15228) [BUG] Rename session dialog treats IME composition-confirm Enter as submit
-- [#15725](https://github.com/deepseek-ai/deepseek-harness/discussions/15725) [Bug] agent-team 的 defaultEnabled 对 Web「新会话」不生效：空白 Session 复用走 resume，被 source===startup 挡住
-- [#9434](https://github.com/deepseek-ai/deepseek-harness/discussions/9434) [Bug] opencode-go/deepseek-v4.1-flash: prompt_tokens + max_tokens > 2^20 时上游 400，错误体被截成 31 字节（UI 显示 "400 status code (no body)"），可用上下文只剩 63%
-- [#16085](https://github.com/deepseek-ai/deepseek-harness/discussions/16085) [Bug] Windows 桌面版 0.3.0-rc.4 远程执行主机握手失败：Electron 宿主与独立 Node daemon 的 V8 序列化帧版本不兼容
-- [#15581](https://github.com/deepseek-ai/deepseek-harness/discussions/15581) [Bug] IM 斜杠命令全部失效：parseCommand() 与 normalize() 不兼容（dsh-im 0.3.0-rc.1）
-- [#16069](https://github.com/deepseek-ai/deepseek-harness/discussions/16069) [Bug] MODEL_SWITCH_COMPACTION_FAILED 每个 turn 重试压缩约 9 小时，消耗 15.5 亿 token，缺少熔断
-- [#16081](https://github.com/deepseek-ai/deepseek-harness/discussions/16081) [Bug][Windows][NVIDIA] 2K 主屏整窗频繁闪烁：NVIDIA 垂直同步设为“快”时出现，关闭后恢复正常
-- [#15395](https://github.com/deepseek-ai/deepseek-harness/discussions/15395) [Bug] Synchronous client HMR polling can stall all desktop host requests on slow filesystem metadata reads
-- [#16080](https://github.com/deepseek-ai/deepseek-harness/discussions/16080) [Bug][Windows][Updater] In-app update silently fails and never restarts (MoveFileExW error 5): VS Code watches the PATH entry inside the install dir; helper processes survive quit; no error shown
-- [#16077](https://github.com/deepseek-ai/deepseek-harness/discussions/16077) [Bug][macOS][Computer Use] window.click(elementId) routes Office popup items to the main window; selection is dismissed without being applied
-- [#15413](https://github.com/deepseek-ai/deepseek-harness/discussions/15413) [Bug] 手机浏览器/PWA 弹出软键盘时输入框被遮挡，不随键盘上移
-- [#13902](https://github.com/deepseek-ai/deepseek-harness/discussions/13902) [Bug] Compaction overflow recovery deadlocks when the compacted span itself exceeds the model's context window
-- [#16075](https://github.com/deepseek-ai/deepseek-harness/discussions/16075) [Bug][Windows] Slash-prefixed drive file links (/D:/...) fail in preview
-- [#3222](https://github.com/deepseek-ai/deepseek-harness/discussions/3222) [Bug] HTTP 403 授权拒绝被归类为 AUTH，UI 显示 "API key is invalid"，原始错误不可见
+- [#16177](https://github.com/deepseek-ai/deepseek-harness/discussions/16177) [Bug] Windows 无控制台 danger-full-access 会话中普通子进程以 0xC0000142 失败（Windows Job runner 继承 stdin fd）
+- [#16170](https://github.com/deepseek-ai/deepseek-harness/discussions/16170) [Bug] Timeline 进度条运行中一直 0%，任务全部完成才跳到 100%
+- [#16159](https://github.com/deepseek-ai/deepseek-harness/discussions/16159) [Bug][Windows] 桌面版装在 workspace 目录内时，workspace-write 会话打完 Low 完整性标签后桌面版永久无法启动（0x80000003 / renderer launch-failed）
+- [#16172](https://github.com/deepseek-ai/deepseek-harness/discussions/16172) [Bug] Windows: “Show file location” is disabled for Markdown folder links and uploaded-image previews
+- [#16171](https://github.com/deepseek-ai/deepseek-harness/discussions/16171) [Bug][Windows] ClientModuleRegistry runs 200+ synchronous locatePkgJson() calls during host shutdown (blocking event loop ~600–755ms, contributing to 5s update stop-failed)
+- [#15649](https://github.com/deepseek-ai/deepseek-harness/discussions/15649) [Bug][Safety] 0.3.0-rc.2 (Windows): PowerShell $home 只读变量赋值失败后继续执行 Remove-Item，误删用户主目录
+- [#16175](https://github.com/deepseek-ai/deepseek-harness/discussions/16175) [Bug][macOS 27.3][Computer Use] 辅助功能授权仍引导“拖入列表”，但 macOS 27.3 已改为“系统与 App 保护覆盖”且不接受拖放
+- [#14795](https://github.com/deepseek-ai/deepseek-harness/discussions/14795) [BUG] Reasoning-only responses are silently treated as completed turns (empty reply)
+- [#15598](https://github.com/deepseek-ai/deepseek-harness/discussions/15598) [Bug] Forge shows "Status updates stopped" in subagent sessions even outside Git repositories
+- [#16165](https://github.com/deepseek-ai/deepseek-harness/discussions/16165) [Bug][Windows][CUA] window-level typeText/paste/pressKey are no-ops in Notepad++ (Scintilla child)
+- [#16164](https://github.com/deepseek-ai/deepseek-harness/discussions/16164) [Bug][Windows][CUA] getApp() hangs indefinitely for Explorer and UWP Notepad
+- [#16163](https://github.com/deepseek-ai/deepseek-harness/discussions/16163) [Bug][Windows][CUA] scroll() reports dispatched but does not move Notepad++ (Scintilla) views
+- [#16162](https://github.com/deepseek-ai/deepseek-harness/discussions/16162) [Bug] File tools don't expand "~" on execution hosts — writes land in a literal "~" directory (patch included)
+- [#16161](https://github.com/deepseek-ai/deepseek-harness/discussions/16161) [Bug] 0.3.0-rc.2: MODEL_SWITCH_COMPACTION_FAILED 失败 turn 归还 claim + 重发堆积，后续 turn 依次重放旧提示，最新指令滞留 inbox 未送达
+- [#16124](https://github.com/deepseek-ai/deepseek-harness/discussions/16124) Bug: llm-pi-ai replays assistants with zero usage, so max_tokens is clamped from a char estimate (~2.7x too high) and replies truncate at 32768
+- [#16156](https://github.com/deepseek-ai/deepseek-harness/discussions/16156) [bug] 思考过程折叠功能没起作用
+- [#16106](https://github.com/deepseek-ai/deepseek-harness/discussions/16106) [Bug] 0.3.0-rc.4：连续 12 步在 49-token 候选上压缩失败，跨轮次累计等待 234 秒 / Repeated pre-step compaction after shrink rejection
+- [#5262](https://github.com/deepseek-ai/deepseek-harness/discussions/5262) [BUG] 会话结束后任务面板仍显示"进行中"的 todo：todos 投影只在下次 turn/start 清空，TodoPanel 缺会话活性信号
+- [#15980](https://github.com/deepseek-ai/deepseek-harness/discussions/15980) [BUG] DSH Desktop renderer crashes repeatedly on Windows 10 (0.3.0-rc.1 / rc.2), no crash dump captured
+- [#14605](https://github.com/deepseek-ai/deepseek-harness/discussions/14605) [Bug][0.2.3-alpha.3] ui-primitives Menu: dependency-less effect calls setExternalAnchor every render → React 19 error #185 during streaming turns
+- [#10352](https://github.com/deepseek-ai/deepseek-harness/discussions/10352) [Bug Report] Linux 微信截图无法粘贴进 composer：剪贴板对 image/* 请求一律返回 BMP 字节（Arch + WeChat Linux AppImage）
+- [#15187](https://github.com/deepseek-ai/deepseek-harness/discussions/15187) [bug]请求体在孤立 UTF-16 代理字符处静默截断，导致会话无法继续
+- [#16127](https://github.com/deepseek-ai/deepseek-harness/discussions/16127) Bug: assistant text block after tool_use (from another provider) makes DeepSeek /anthropic reject every request with 400
 
 ## 📋 官方名单配置
 _当前 logins_: `chinesezjc, creatixchu, geeeekexplorer, imccyu, j-xiang, kermanx, kingwl, leggasai, lsdsjy, pku-xht, shigma, tianyicui, turtle1999, yifandingd, yifffan, zdaxie`
 _当前 orgs_: `deepseek-ai`
 _编辑 `maintainers.json` 或新建 `maintainers.local.json` 后提交触发新一轮扫描即可生效。_
 
-_Last updated: 2026-12-20T03:14:23.434Z_
+_Last updated: 2026-12-21T03:36:47.745Z_

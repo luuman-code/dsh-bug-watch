@@ -1,0 +1,451 @@
+{
+  "generatedAt": "2026-12-21T03:36:47.745Z",
+  "date": "2026-12-21",
+  "repo": "deepseek-ai/deepseek-harness",
+  "summary": {
+    "totalBugs": 3391,
+    "newLast24h": 16,
+    "updatedToday": 2,
+    "resolvedBugs": 35,
+    "answeredBugs": 22,
+    "resolvedOrAnswered": 57,
+    "tierBreakdown": {
+      "official": 1,
+      "community": 22,
+      "reported": 3368
+    }
+  },
+  "byCategory": {
+    "llm-adapter": [
+      {
+        "number": 16187,
+        "title": "[Bug] llm-pi-ai caps replies at 1 token near the context window, before compaction starts",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16187",
+        "createdAt": "2026-12-21T02:00:08Z",
+        "updatedAt": "2026-12-21T02:00:08Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16187,
+        "title": "[Bug] llm-pi-ai caps replies at 1 token near the context window, before compaction starts",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16187",
+        "createdAt": "2026-12-21T02:00:08Z",
+        "updatedAt": "2026-12-21T02:00:08Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      }
+    ],
+    "subagent": [
+      {
+        "number": 16185,
+        "title": "[Bug] `web_search`/`web_fetch` missing from the first model request of fresh Agents (subagent spawn / resume) — tools-array flip busts the prefix KV-cache",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16185",
+        "createdAt": "2026-12-20T21:33:52Z",
+        "updatedAt": "2026-12-20T21:33:52Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      }
+    ],
+    "other": [
+      {
+        "number": 16180,
+        "title": "[Bug] 长会话图片超预算后 image/offload 静默卸载旧图，模型只看到元信息文本（dsh-opencode-go / deepseek-v4.1-flash）",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16180",
+        "createdAt": "2026-12-20T18:53:26Z",
+        "updatedAt": "2026-12-20T18:53:26Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16169,
+        "title": "[Bug][Windows] 自定义安装目录启动即闪退（0x80000003）：继承孤立 AppContainer SID 且缺失 ALL APPLICATION PACKAGES 权限",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16169",
+        "createdAt": "2026-12-20T13:19:04Z",
+        "updatedAt": "2026-12-21T01:03:16Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": true,
+        "category": "Q&A",
+        "labels": [],
+        "answerChosenAt": "2026-12-21T01:03:16Z",
+        "answerAuthor": "aturzone",
+        "mergedPRs": [],
+        "tier": "community"
+      },
+      {
+        "number": 16177,
+        "title": "[Bug] Windows 无控制台 danger-full-access 会话中普通子进程以 0xC0000142 失败（Windows Job runner 继承 stdin fd）",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16177",
+        "createdAt": "2026-12-20T16:43:40Z",
+        "updatedAt": "2026-12-20T16:43:40Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16170,
+        "title": "[Bug] Timeline 进度条运行中一直 0%，任务全部完成才跳到 100%",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16170",
+        "createdAt": "2026-12-20T13:23:04Z",
+        "updatedAt": "2026-12-20T15:14:38Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16172,
+        "title": "[Bug] Windows: “Show file location” is disabled for Markdown folder links and uploaded-image previews",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16172",
+        "createdAt": "2026-12-20T13:54:06Z",
+        "updatedAt": "2026-12-20T14:50:02Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16171,
+        "title": "[Bug][Windows] ClientModuleRegistry runs 200+ synchronous locatePkgJson() calls during host shutdown (blocking event loop ~600–755ms, contributing to 5s update stop-failed)",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16171",
+        "createdAt": "2026-12-20T13:52:44Z",
+        "updatedAt": "2026-12-20T14:48:51Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16175,
+        "title": "[Bug][macOS 27.3][Computer Use] 辅助功能授权仍引导“拖入列表”，但 macOS 27.3 已改为“系统与 App 保护覆盖”且不接受拖放",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16175",
+        "createdAt": "2026-12-20T14:04:38Z",
+        "updatedAt": "2026-12-20T14:04:38Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16165,
+        "title": "[Bug][Windows][CUA] window-level typeText/paste/pressKey are no-ops in Notepad++ (Scintilla child)",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16165",
+        "createdAt": "2026-12-20T12:50:46Z",
+        "updatedAt": "2026-12-20T12:50:46Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16164,
+        "title": "[Bug][Windows][CUA] getApp() hangs indefinitely for Explorer and UWP Notepad",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16164",
+        "createdAt": "2026-12-20T12:50:26Z",
+        "updatedAt": "2026-12-20T12:50:26Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16162,
+        "title": "[Bug] File tools don't expand \"~\" on execution hosts — writes land in a literal \"~\" directory (patch included)",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16162",
+        "createdAt": "2026-12-20T12:38:58Z",
+        "updatedAt": "2026-12-20T12:38:58Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16161,
+        "title": "[Bug] 0.3.0-rc.2: MODEL_SWITCH_COMPACTION_FAILED 失败 turn 归还 claim + 重发堆积，后续 turn 依次重放旧提示，最新指令滞留 inbox 未送达",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16161",
+        "createdAt": "2026-12-20T12:12:42Z",
+        "updatedAt": "2026-12-20T12:12:42Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16156,
+        "title": "[bug] 思考过程折叠功能没起作用",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16156",
+        "createdAt": "2026-12-20T10:59:19Z",
+        "updatedAt": "2026-12-20T11:40:02Z",
+        "closedAt": "2026-12-20T11:40:02Z",
+        "stateReason": "RESOLVED",
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      },
+      {
+        "number": 16169,
+        "title": "[Bug][Windows] 自定义安装目录启动即闪退（0x80000003）：继承孤立 AppContainer SID 且缺失 ALL APPLICATION PACKAGES 权限",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16169",
+        "createdAt": "2026-12-20T13:19:04Z",
+        "updatedAt": "2026-12-21T01:03:16Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": true,
+        "category": "Q&A",
+        "labels": [],
+        "answerChosenAt": "2026-12-21T01:03:16Z",
+        "answerAuthor": "aturzone",
+        "mergedPRs": [],
+        "tier": "community"
+      }
+    ],
+    "win-sandbox": [
+      {
+        "number": 16159,
+        "title": "[Bug][Windows] 桌面版装在 workspace 目录内时，workspace-write 会话打完 Low 完整性标签后桌面版永久无法启动（0x80000003 / renderer launch-failed）",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16159",
+        "createdAt": "2026-12-20T11:34:58Z",
+        "updatedAt": "2026-12-20T14:52:59Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      }
+    ],
+    "web-ui": [
+      {
+        "number": 16163,
+        "title": "[Bug][Windows][CUA] scroll() reports dispatched but does not move Notepad++ (Scintilla) views",
+        "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16163",
+        "createdAt": "2026-12-20T12:49:51Z",
+        "updatedAt": "2026-12-20T12:49:51Z",
+        "closedAt": null,
+        "stateReason": null,
+        "isAnswered": false,
+        "category": "General",
+        "labels": [],
+        "answerChosenAt": null,
+        "answerAuthor": null,
+        "mergedPRs": [],
+        "tier": "reported"
+      }
+    ]
+  },
+  "newBugs": [
+    {
+      "number": 16187,
+      "title": "[Bug] llm-pi-ai caps replies at 1 token near the context window, before compaction starts",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16187",
+      "tier": "reported",
+      "createdAt": "2026-12-21T02:00:08Z",
+      "labels": []
+    },
+    {
+      "number": 16185,
+      "title": "[Bug] `web_search`/`web_fetch` missing from the first model request of fresh Agents (subagent spawn / resume) — tools-array flip busts the prefix KV-cache",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16185",
+      "tier": "reported",
+      "createdAt": "2026-12-20T21:33:52Z",
+      "labels": []
+    },
+    {
+      "number": 16180,
+      "title": "[Bug] 长会话图片超预算后 image/offload 静默卸载旧图，模型只看到元信息文本（dsh-opencode-go / deepseek-v4.1-flash）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16180",
+      "tier": "reported",
+      "createdAt": "2026-12-20T18:53:26Z",
+      "labels": []
+    },
+    {
+      "number": 16169,
+      "title": "[Bug][Windows] 自定义安装目录启动即闪退（0x80000003）：继承孤立 AppContainer SID 且缺失 ALL APPLICATION PACKAGES 权限",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16169",
+      "tier": "community",
+      "createdAt": "2026-12-20T13:19:04Z",
+      "labels": []
+    },
+    {
+      "number": 16177,
+      "title": "[Bug] Windows 无控制台 danger-full-access 会话中普通子进程以 0xC0000142 失败（Windows Job runner 继承 stdin fd）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16177",
+      "tier": "reported",
+      "createdAt": "2026-12-20T16:43:40Z",
+      "labels": []
+    },
+    {
+      "number": 16170,
+      "title": "[Bug] Timeline 进度条运行中一直 0%，任务全部完成才跳到 100%",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16170",
+      "tier": "reported",
+      "createdAt": "2026-12-20T13:23:04Z",
+      "labels": []
+    },
+    {
+      "number": 16159,
+      "title": "[Bug][Windows] 桌面版装在 workspace 目录内时，workspace-write 会话打完 Low 完整性标签后桌面版永久无法启动（0x80000003 / renderer launch-failed）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16159",
+      "tier": "reported",
+      "createdAt": "2026-12-20T11:34:58Z",
+      "labels": []
+    },
+    {
+      "number": 16172,
+      "title": "[Bug] Windows: “Show file location” is disabled for Markdown folder links and uploaded-image previews",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16172",
+      "tier": "reported",
+      "createdAt": "2026-12-20T13:54:06Z",
+      "labels": []
+    },
+    {
+      "number": 16171,
+      "title": "[Bug][Windows] ClientModuleRegistry runs 200+ synchronous locatePkgJson() calls during host shutdown (blocking event loop ~600–755ms, contributing to 5s update stop-failed)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16171",
+      "tier": "reported",
+      "createdAt": "2026-12-20T13:52:44Z",
+      "labels": []
+    },
+    {
+      "number": 16175,
+      "title": "[Bug][macOS 27.3][Computer Use] 辅助功能授权仍引导“拖入列表”，但 macOS 27.3 已改为“系统与 App 保护覆盖”且不接受拖放",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16175",
+      "tier": "reported",
+      "createdAt": "2026-12-20T14:04:38Z",
+      "labels": []
+    },
+    {
+      "number": 16165,
+      "title": "[Bug][Windows][CUA] window-level typeText/paste/pressKey are no-ops in Notepad++ (Scintilla child)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16165",
+      "tier": "reported",
+      "createdAt": "2026-12-20T12:50:46Z",
+      "labels": []
+    },
+    {
+      "number": 16164,
+      "title": "[Bug][Windows][CUA] getApp() hangs indefinitely for Explorer and UWP Notepad",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16164",
+      "tier": "reported",
+      "createdAt": "2026-12-20T12:50:26Z",
+      "labels": []
+    },
+    {
+      "number": 16163,
+      "title": "[Bug][Windows][CUA] scroll() reports dispatched but does not move Notepad++ (Scintilla) views",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16163",
+      "tier": "reported",
+      "createdAt": "2026-12-20T12:49:51Z",
+      "labels": []
+    },
+    {
+      "number": 16162,
+      "title": "[Bug] File tools don't expand \"~\" on execution hosts — writes land in a literal \"~\" directory (patch included)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16162",
+      "tier": "reported",
+      "createdAt": "2026-12-20T12:38:58Z",
+      "labels": []
+    },
+    {
+      "number": 16161,
+      "title": "[Bug] 0.3.0-rc.2: MODEL_SWITCH_COMPACTION_FAILED 失败 turn 归还 claim + 重发堆积，后续 turn 依次重放旧提示，最新指令滞留 inbox 未送达",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16161",
+      "tier": "reported",
+      "createdAt": "2026-12-20T12:12:42Z",
+      "labels": []
+    },
+    {
+      "number": 16156,
+      "title": "[bug] 思考过程折叠功能没起作用",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16156",
+      "tier": "reported",
+      "createdAt": "2026-12-20T10:59:19Z",
+      "labels": []
+    }
+  ],
+  "updatedBugs": [],
+  "digestIndexUrl": "https://raw.githubusercontent.com/luuman-code/dsh-bug-watch/master/digest/index.md",
+  "digestLatestUrl": "https://raw.githubusercontent.com/luuman-code/dsh-bug-watch/master/digest/notifications/latest.json"
+}
